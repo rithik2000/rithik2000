@@ -98,7 +98,7 @@ Bachelor of Technology in Computer Science, Gitam University
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=rithik2000&style=for-the-badge&color=36BCF7)
+![Profile Views](https://komarev.com/ghpvc/?username=Rithikk23&style=for-the-badge&color=36BCF7)
 
 Open to connecting about GenAI, RAG systems, Agentic AI, NLP, cloud AI platforms, and production MLOps.
 
